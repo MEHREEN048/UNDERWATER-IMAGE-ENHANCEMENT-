@@ -1,0 +1,1898 @@
+{
+ "dataset-1-UODD": {
+  "images": [
+   {
+    "id": "002514",
+    "width": 400,
+    "height": 300,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-1-UODD/002514/0-original.jpg",
+      "metrics": {
+       "colorCast": 26.7,
+       "contrast": 15.1,
+       "localContrast": 4.41,
+       "brightness": 36.9,
+       "sharpness": 107,
+       "uciqe": 0.367
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-1-UODD/002514/1-color.jpg",
+      "metrics": {
+       "colorCast": 0.1,
+       "contrast": 13.7,
+       "localContrast": 4.09,
+       "brightness": 32.6,
+       "sharpness": 105,
+       "uciqe": 0.207
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-1-UODD/002514/2-clahe.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 18.6,
+       "localContrast": 8.49,
+       "brightness": 40.0,
+       "sharpness": 492,
+       "uciqe": 0.255
+      }
+     },
+     {
+      "id": "sharpen",
+      "name": "Sharpening",
+      "file": "images/dataset-1-UODD/002514/3-sharpen.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 19.3,
+       "localContrast": 9.74,
+       "brightness": 40.0,
+       "sharpness": 1119,
+       "uciqe": 0.268
+      }
+     }
+    ]
+   },
+   {
+    "id": "002588",
+    "width": 400,
+    "height": 300,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-1-UODD/002588/0-original.jpg",
+      "metrics": {
+       "colorCast": 33.2,
+       "contrast": 11.8,
+       "localContrast": 5.0,
+       "brightness": 52.0,
+       "sharpness": 77,
+       "uciqe": 0.302
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-1-UODD/002588/1-color.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 10.9,
+       "localContrast": 4.67,
+       "brightness": 47.6,
+       "sharpness": 76,
+       "uciqe": 0.169
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-1-UODD/002588/2-clahe.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 17.2,
+       "localContrast": 10.37,
+       "brightness": 50.3,
+       "sharpness": 386,
+       "uciqe": 0.241
+      }
+     },
+     {
+      "id": "sharpen",
+      "name": "Sharpening",
+      "file": "images/dataset-1-UODD/002588/3-sharpen.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 18.0,
+       "localContrast": 11.53,
+       "brightness": 50.3,
+       "sharpness": 861,
+       "uciqe": 0.25
+      }
+     }
+    ]
+   },
+   {
+    "id": "003220",
+    "width": 400,
+    "height": 300,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-1-UODD/003220/0-original.jpg",
+      "metrics": {
+       "colorCast": 42.0,
+       "contrast": 16.1,
+       "localContrast": 1.67,
+       "brightness": 62.1,
+       "sharpness": 15,
+       "uciqe": 0.337
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-1-UODD/003220/1-color.jpg",
+      "metrics": {
+       "colorCast": 0.8,
+       "contrast": 14.0,
+       "localContrast": 1.58,
+       "brightness": 57.7,
+       "sharpness": 18,
+       "uciqe": 0.204
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-1-UODD/003220/2-clahe.jpg",
+      "metrics": {
+       "colorCast": 0.8,
+       "contrast": 14.0,
+       "localContrast": 3.74,
+       "brightness": 58.5,
+       "sharpness": 121,
+       "uciqe": 0.219
+      }
+     },
+     {
+      "id": "sharpen",
+      "name": "Sharpening",
+      "file": "images/dataset-1-UODD/003220/3-sharpen.jpg",
+      "metrics": {
+       "colorCast": 0.8,
+       "contrast": 14.2,
+       "localContrast": 4.27,
+       "brightness": 58.5,
+       "sharpness": 283,
+       "uciqe": 0.222
+      }
+     }
+    ]
+   },
+   {
+    "id": "003507",
+    "width": 400,
+    "height": 300,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-1-UODD/003507/0-original.jpg",
+      "metrics": {
+       "colorCast": 29.5,
+       "contrast": 17.6,
+       "localContrast": 5.62,
+       "brightness": 54.9,
+       "sharpness": 188,
+       "uciqe": 0.36
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-1-UODD/003507/1-color.jpg",
+      "metrics": {
+       "colorCast": 0.4,
+       "contrast": 16.2,
+       "localContrast": 5.36,
+       "brightness": 51.2,
+       "sharpness": 180,
+       "uciqe": 0.232
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-1-UODD/003507/2-clahe.jpg",
+      "metrics": {
+       "colorCast": 0.4,
+       "contrast": 19.6,
+       "localContrast": 11.22,
+       "brightness": 51.1,
+       "sharpness": 792,
+       "uciqe": 0.273
+      }
+     },
+     {
+      "id": "sharpen",
+      "name": "Sharpening",
+      "file": "images/dataset-1-UODD/003507/3-sharpen.jpg",
+      "metrics": {
+       "colorCast": 0.3,
+       "contrast": 20.8,
+       "localContrast": 12.85,
+       "brightness": 51.0,
+       "sharpness": 1763,
+       "uciqe": 0.288
+      }
+     }
+    ]
+   },
+   {
+    "id": "003753",
+    "width": 400,
+    "height": 300,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-1-UODD/003753/0-original.jpg",
+      "metrics": {
+       "colorCast": 39.5,
+       "contrast": 4.1,
+       "localContrast": 1.73,
+       "brightness": 55.4,
+       "sharpness": 27,
+       "uciqe": 0.225
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-1-UODD/003753/1-color.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 3.7,
+       "localContrast": 1.66,
+       "brightness": 50.6,
+       "sharpness": 29,
+       "uciqe": 0.087
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-1-UODD/003753/2-clahe.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 7.6,
+       "localContrast": 4.23,
+       "brightness": 53.4,
+       "sharpness": 186,
+       "uciqe": 0.143
+      }
+     },
+     {
+      "id": "sharpen",
+      "name": "Sharpening",
+      "file": "images/dataset-1-UODD/003753/3-sharpen.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 8.2,
+       "localContrast": 4.95,
+       "brightness": 53.4,
+       "sharpness": 431,
+       "uciqe": 0.152
+      }
+     }
+    ]
+   },
+   {
+    "id": "004134",
+    "width": 400,
+    "height": 300,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-1-UODD/004134/0-original.jpg",
+      "metrics": {
+       "colorCast": 36.5,
+       "contrast": 11.5,
+       "localContrast": 1.82,
+       "brightness": 59.0,
+       "sharpness": 26,
+       "uciqe": 0.315
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-1-UODD/004134/1-color.jpg",
+      "metrics": {
+       "colorCast": 0.8,
+       "contrast": 9.7,
+       "localContrast": 1.75,
+       "brightness": 55.1,
+       "sharpness": 29,
+       "uciqe": 0.188
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-1-UODD/004134/2-clahe.jpg",
+      "metrics": {
+       "colorCast": 0.7,
+       "contrast": 11.3,
+       "localContrast": 4.08,
+       "brightness": 55.9,
+       "sharpness": 182,
+       "uciqe": 0.216
+      }
+     },
+     {
+      "id": "sharpen",
+      "name": "Sharpening",
+      "file": "images/dataset-1-UODD/004134/3-sharpen.jpg",
+      "metrics": {
+       "colorCast": 0.7,
+       "contrast": 11.8,
+       "localContrast": 4.67,
+       "brightness": 55.9,
+       "sharpness": 416,
+       "uciqe": 0.222
+      }
+     }
+    ]
+   },
+   {
+    "id": "004311",
+    "width": 400,
+    "height": 300,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-1-UODD/004311/0-original.jpg",
+      "metrics": {
+       "colorCast": 40.5,
+       "contrast": 10.2,
+       "localContrast": 1.5,
+       "brightness": 52.2,
+       "sharpness": 8,
+       "uciqe": 0.318
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-1-UODD/004311/1-color.jpg",
+      "metrics": {
+       "colorCast": 0.5,
+       "contrast": 8.2,
+       "localContrast": 1.37,
+       "brightness": 46.9,
+       "sharpness": 9,
+       "uciqe": 0.155
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-1-UODD/004311/2-clahe.jpg",
+      "metrics": {
+       "colorCast": 0.5,
+       "contrast": 10.0,
+       "localContrast": 3.3,
+       "brightness": 49.6,
+       "sharpness": 66,
+       "uciqe": 0.169
+      }
+     },
+     {
+      "id": "sharpen",
+      "name": "Sharpening",
+      "file": "images/dataset-1-UODD/004311/3-sharpen.jpg",
+      "metrics": {
+       "colorCast": 0.5,
+       "contrast": 10.2,
+       "localContrast": 3.68,
+       "brightness": 49.6,
+       "sharpness": 156,
+       "uciqe": 0.172
+      }
+     }
+    ]
+   },
+   {
+    "id": "004319",
+    "width": 400,
+    "height": 300,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-1-UODD/004319/0-original.jpg",
+      "metrics": {
+       "colorCast": 32.8,
+       "contrast": 7.9,
+       "localContrast": 1.82,
+       "brightness": 41.6,
+       "sharpness": 7,
+       "uciqe": 0.266
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-1-UODD/004319/1-color.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 6.7,
+       "localContrast": 1.64,
+       "brightness": 36.6,
+       "sharpness": 9,
+       "uciqe": 0.101
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-1-UODD/004319/2-clahe.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 11.1,
+       "localContrast": 4.04,
+       "brightness": 41.0,
+       "sharpness": 60,
+       "uciqe": 0.149
+      }
+     },
+     {
+      "id": "sharpen",
+      "name": "Sharpening",
+      "file": "images/dataset-1-UODD/004319/3-sharpen.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 11.3,
+       "localContrast": 4.38,
+       "brightness": 41.0,
+       "sharpness": 144,
+       "uciqe": 0.153
+      }
+     }
+    ]
+   },
+   {
+    "id": "004476",
+    "width": 400,
+    "height": 300,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-1-UODD/004476/0-original.jpg",
+      "metrics": {
+       "colorCast": 32.8,
+       "contrast": 7.9,
+       "localContrast": 2.94,
+       "brightness": 49.2,
+       "sharpness": 40,
+       "uciqe": 0.26
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-1-UODD/004476/1-color.jpg",
+      "metrics": {
+       "colorCast": 0.3,
+       "contrast": 7.0,
+       "localContrast": 2.78,
+       "brightness": 44.9,
+       "sharpness": 42,
+       "uciqe": 0.131
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-1-UODD/004476/2-clahe.jpg",
+      "metrics": {
+       "colorCast": 0.3,
+       "contrast": 11.9,
+       "localContrast": 6.9,
+       "brightness": 48.2,
+       "sharpness": 265,
+       "uciqe": 0.192
+      }
+     },
+     {
+      "id": "sharpen",
+      "name": "Sharpening",
+      "file": "images/dataset-1-UODD/004476/3-sharpen.jpg",
+      "metrics": {
+       "colorCast": 0.3,
+       "contrast": 12.6,
+       "localContrast": 7.83,
+       "brightness": 48.2,
+       "sharpness": 594,
+       "uciqe": 0.2
+      }
+     }
+    ]
+   },
+   {
+    "id": "004542",
+    "width": 400,
+    "height": 300,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-1-UODD/004542/0-original.jpg",
+      "metrics": {
+       "colorCast": 28.1,
+       "contrast": 15.3,
+       "localContrast": 2.85,
+       "brightness": 45.8,
+       "sharpness": 48,
+       "uciqe": 0.369
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-1-UODD/004542/1-color.jpg",
+      "metrics": {
+       "colorCast": 0.5,
+       "contrast": 13.5,
+       "localContrast": 2.73,
+       "brightness": 42.0,
+       "sharpness": 52,
+       "uciqe": 0.218
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-1-UODD/004542/2-clahe.jpg",
+      "metrics": {
+       "colorCast": 0.5,
+       "contrast": 15.5,
+       "localContrast": 6.19,
+       "brightness": 45.1,
+       "sharpness": 307,
+       "uciqe": 0.228
+      }
+     },
+     {
+      "id": "sharpen",
+      "name": "Sharpening",
+      "file": "images/dataset-1-UODD/004542/3-sharpen.jpg",
+      "metrics": {
+       "colorCast": 0.5,
+       "contrast": 16.0,
+       "localContrast": 7.12,
+       "brightness": 45.0,
+       "sharpness": 704,
+       "uciqe": 0.233
+      }
+     }
+    ]
+   }
+  ],
+  "averages": [
+   {
+    "name": "Original",
+    "colorCast": 34.16,
+    "contrast": 11.75,
+    "localContrast": 2.936,
+    "brightness": 50.91,
+    "sharpness": 54.3,
+    "uciqe": 0.312
+   },
+   {
+    "name": "Color Correction",
+    "colorCast": 0.4,
+    "contrast": 10.36,
+    "localContrast": 2.763,
+    "brightness": 46.52,
+    "sharpness": 54.9,
+    "uciqe": 0.169
+   },
+   {
+    "name": "CLAHE",
+    "colorCast": 0.4,
+    "contrast": 13.68,
+    "localContrast": 6.256,
+    "brightness": 49.31,
+    "sharpness": 285.7,
+    "uciqe": 0.208
+   },
+   {
+    "name": "Sharpening",
+    "colorCast": 0.39,
+    "contrast": 14.24,
+    "localContrast": 7.102,
+    "brightness": 49.29,
+    "sharpness": 647.1,
+    "uciqe": 0.216
+   }
+  ]
+ },
+ "dataset-2-UTDAC2020": {
+  "images": [
+   {
+    "id": "000904",
+    "width": 3840,
+    "height": 2160,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-2-UTDAC2020/000904/0-original.jpg",
+      "metrics": {
+       "colorCast": 56.6,
+       "contrast": 10.9,
+       "localContrast": 3.58,
+       "brightness": 55.3,
+       "sharpness": 91,
+       "uciqe": 0.424
+      }
+     },
+     {
+      "id": "dehaze",
+      "name": "Dehazing",
+      "file": "images/dataset-2-UTDAC2020/000904/1-dehaze.jpg",
+      "metrics": {
+       "colorCast": 49.9,
+       "contrast": 15.5,
+       "localContrast": 5.79,
+       "brightness": 50.5,
+       "sharpness": 227,
+       "uciqe": 0.488
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-2-UTDAC2020/000904/2-color.jpg",
+      "metrics": {
+       "colorCast": 0.3,
+       "contrast": 12.7,
+       "localContrast": 4.81,
+       "brightness": 43.4,
+       "sharpness": 230,
+       "uciqe": 0.279
+      }
+     },
+     {
+      "id": "denoise",
+      "name": "Denoising",
+      "file": "images/dataset-2-UTDAC2020/000904/3-denoise.jpg",
+      "metrics": {
+       "colorCast": 0.3,
+       "contrast": 12.7,
+       "localContrast": 4.69,
+       "brightness": 43.4,
+       "sharpness": 171,
+       "uciqe": 0.278
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-2-UTDAC2020/000904/4-clahe.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 16.7,
+       "localContrast": 9.2,
+       "brightness": 49.2,
+       "sharpness": 636,
+       "uciqe": 0.286
+      }
+     }
+    ]
+   },
+   {
+    "id": "001262",
+    "width": 720,
+    "height": 405,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-2-UTDAC2020/001262/0-original.jpg",
+      "metrics": {
+       "colorCast": 67.5,
+       "contrast": 9.9,
+       "localContrast": 2.67,
+       "brightness": 63.8,
+       "sharpness": 37,
+       "uciqe": 0.331
+      }
+     },
+     {
+      "id": "dehaze",
+      "name": "Dehazing",
+      "file": "images/dataset-2-UTDAC2020/001262/1-dehaze.jpg",
+      "metrics": {
+       "colorCast": 63.9,
+       "contrast": 10.3,
+       "localContrast": 3.56,
+       "brightness": 52.7,
+       "sharpness": 66,
+       "uciqe": 0.362
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-2-UTDAC2020/001262/2-color.jpg",
+      "metrics": {
+       "colorCast": 0.3,
+       "contrast": 9.0,
+       "localContrast": 3.27,
+       "brightness": 44.5,
+       "sharpness": 61,
+       "uciqe": 0.16
+      }
+     },
+     {
+      "id": "denoise",
+      "name": "Denoising",
+      "file": "images/dataset-2-UTDAC2020/001262/3-denoise.jpg",
+      "metrics": {
+       "colorCast": 0.3,
+       "contrast": 8.9,
+       "localContrast": 3.09,
+       "brightness": 44.5,
+       "sharpness": 32,
+       "uciqe": 0.157
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-2-UTDAC2020/001262/4-clahe.jpg",
+      "metrics": {
+       "colorCast": 0.3,
+       "contrast": 14.4,
+       "localContrast": 6.96,
+       "brightness": 48.1,
+       "sharpness": 137,
+       "uciqe": 0.212
+      }
+     }
+    ]
+   },
+   {
+    "id": "001413",
+    "width": 1920,
+    "height": 1080,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-2-UTDAC2020/001413/0-original.jpg",
+      "metrics": {
+       "colorCast": 72.7,
+       "contrast": 9.0,
+       "localContrast": 1.98,
+       "brightness": 66.4,
+       "sharpness": 37,
+       "uciqe": 0.334
+      }
+     },
+     {
+      "id": "dehaze",
+      "name": "Dehazing",
+      "file": "images/dataset-2-UTDAC2020/001413/1-dehaze.jpg",
+      "metrics": {
+       "colorCast": 70.2,
+       "contrast": 14.7,
+       "localContrast": 3.52,
+       "brightness": 64.0,
+       "sharpness": 117,
+       "uciqe": 0.393
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-2-UTDAC2020/001413/2-color.jpg",
+      "metrics": {
+       "colorCast": 1.1,
+       "contrast": 12.1,
+       "localContrast": 3.22,
+       "brightness": 56.7,
+       "sharpness": 112,
+       "uciqe": 0.21
+      }
+     },
+     {
+      "id": "denoise",
+      "name": "Denoising",
+      "file": "images/dataset-2-UTDAC2020/001413/3-denoise.jpg",
+      "metrics": {
+       "colorCast": 1.1,
+       "contrast": 12.0,
+       "localContrast": 3.14,
+       "brightness": 56.7,
+       "sharpness": 78,
+       "uciqe": 0.209
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-2-UTDAC2020/001413/4-clahe.jpg",
+      "metrics": {
+       "colorCast": 1.1,
+       "contrast": 15.1,
+       "localContrast": 7.16,
+       "brightness": 56.8,
+       "sharpness": 401,
+       "uciqe": 0.244
+      }
+     }
+    ]
+   },
+   {
+    "id": "001610",
+    "width": 1920,
+    "height": 1080,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-2-UTDAC2020/001610/0-original.jpg",
+      "metrics": {
+       "colorCast": 74.5,
+       "contrast": 5.7,
+       "localContrast": 1.28,
+       "brightness": 67.9,
+       "sharpness": 8,
+       "uciqe": 0.281
+      }
+     },
+     {
+      "id": "dehaze",
+      "name": "Dehazing",
+      "file": "images/dataset-2-UTDAC2020/001610/1-dehaze.jpg",
+      "metrics": {
+       "colorCast": 75.0,
+       "contrast": 10.7,
+       "localContrast": 2.46,
+       "brightness": 67.0,
+       "sharpness": 29,
+       "uciqe": 0.358
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-2-UTDAC2020/001610/2-color.jpg",
+      "metrics": {
+       "colorCast": 0.6,
+       "contrast": 9.0,
+       "localContrast": 2.27,
+       "brightness": 60.2,
+       "sharpness": 29,
+       "uciqe": 0.171
+      }
+     },
+     {
+      "id": "denoise",
+      "name": "Denoising",
+      "file": "images/dataset-2-UTDAC2020/001610/3-denoise.jpg",
+      "metrics": {
+       "colorCast": 0.6,
+       "contrast": 9.0,
+       "localContrast": 2.23,
+       "brightness": 60.2,
+       "sharpness": 19,
+       "uciqe": 0.17
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-2-UTDAC2020/001610/4-clahe.jpg",
+      "metrics": {
+       "colorCast": 0.6,
+       "contrast": 11.9,
+       "localContrast": 5.08,
+       "brightness": 59.2,
+       "sharpness": 95,
+       "uciqe": 0.208
+      }
+     }
+    ]
+   },
+   {
+    "id": "001711",
+    "width": 1920,
+    "height": 1080,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-2-UTDAC2020/001711/0-original.jpg",
+      "metrics": {
+       "colorCast": 73.1,
+       "contrast": 6.6,
+       "localContrast": 3.48,
+       "brightness": 61.5,
+       "sharpness": 124,
+       "uciqe": 0.326
+      }
+     },
+     {
+      "id": "dehaze",
+      "name": "Dehazing",
+      "file": "images/dataset-2-UTDAC2020/001711/1-dehaze.jpg",
+      "metrics": {
+       "colorCast": 71.3,
+       "contrast": 7.4,
+       "localContrast": 4.29,
+       "brightness": 54.3,
+       "sharpness": 190,
+       "uciqe": 0.35
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-2-UTDAC2020/001711/2-color.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 6.2,
+       "localContrast": 3.82,
+       "brightness": 45.4,
+       "sharpness": 181,
+       "uciqe": 0.145
+      }
+     },
+     {
+      "id": "denoise",
+      "name": "Denoising",
+      "file": "images/dataset-2-UTDAC2020/001711/3-denoise.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 6.1,
+       "localContrast": 3.69,
+       "brightness": 45.4,
+       "sharpness": 128,
+       "uciqe": 0.143
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-2-UTDAC2020/001711/4-clahe.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 11.4,
+       "localContrast": 8.36,
+       "brightness": 48.2,
+       "sharpness": 576,
+       "uciqe": 0.209
+      }
+     }
+    ]
+   },
+   {
+    "id": "002129",
+    "width": 720,
+    "height": 405,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-2-UTDAC2020/002129/0-original.jpg",
+      "metrics": {
+       "colorCast": 40.0,
+       "contrast": 10.7,
+       "localContrast": 2.42,
+       "brightness": 57.1,
+       "sharpness": 19,
+       "uciqe": 0.328
+      }
+     },
+     {
+      "id": "dehaze",
+      "name": "Dehazing",
+      "file": "images/dataset-2-UTDAC2020/002129/1-dehaze.jpg",
+      "metrics": {
+       "colorCast": 32.6,
+       "contrast": 18.1,
+       "localContrast": 4.03,
+       "brightness": 44.6,
+       "sharpness": 48,
+       "uciqe": 0.42
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-2-UTDAC2020/002129/2-color.jpg",
+      "metrics": {
+       "colorCast": 1.6,
+       "contrast": 14.9,
+       "localContrast": 3.6,
+       "brightness": 39.8,
+       "sharpness": 52,
+       "uciqe": 0.276
+      }
+     },
+     {
+      "id": "denoise",
+      "name": "Denoising",
+      "file": "images/dataset-2-UTDAC2020/002129/3-denoise.jpg",
+      "metrics": {
+       "colorCast": 1.6,
+       "contrast": 14.9,
+       "localContrast": 3.44,
+       "brightness": 39.8,
+       "sharpness": 29,
+       "uciqe": 0.275
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-2-UTDAC2020/002129/4-clahe.jpg",
+      "metrics": {
+       "colorCast": 1.6,
+       "contrast": 17.0,
+       "localContrast": 7.27,
+       "brightness": 45.5,
+       "sharpness": 156,
+       "uciqe": 0.287
+      }
+     }
+    ]
+   },
+   {
+    "id": "005333",
+    "width": 3840,
+    "height": 2160,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-2-UTDAC2020/005333/0-original.jpg",
+      "metrics": {
+       "colorCast": 43.8,
+       "contrast": 6.8,
+       "localContrast": 2.94,
+       "brightness": 56.9,
+       "sharpness": 63,
+       "uciqe": 0.266
+      }
+     },
+     {
+      "id": "dehaze",
+      "name": "Dehazing",
+      "file": "images/dataset-2-UTDAC2020/005333/1-dehaze.jpg",
+      "metrics": {
+       "colorCast": 39.5,
+       "contrast": 10.4,
+       "localContrast": 4.71,
+       "brightness": 48.7,
+       "sharpness": 159,
+       "uciqe": 0.333
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-2-UTDAC2020/005333/2-color.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 9.3,
+       "localContrast": 4.23,
+       "brightness": 43.1,
+       "sharpness": 163,
+       "uciqe": 0.173
+      }
+     },
+     {
+      "id": "denoise",
+      "name": "Denoising",
+      "file": "images/dataset-2-UTDAC2020/005333/3-denoise.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 9.3,
+       "localContrast": 4.13,
+       "brightness": 43.0,
+       "sharpness": 109,
+       "uciqe": 0.172
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-2-UTDAC2020/005333/4-clahe.jpg",
+      "metrics": {
+       "colorCast": 0.2,
+       "contrast": 15.8,
+       "localContrast": 8.91,
+       "brightness": 46.2,
+       "sharpness": 466,
+       "uciqe": 0.242
+      }
+     }
+    ]
+   },
+   {
+    "id": "005725",
+    "width": 3840,
+    "height": 2160,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-2-UTDAC2020/005725/0-original.jpg",
+      "metrics": {
+       "colorCast": 43.5,
+       "contrast": 10.3,
+       "localContrast": 3.4,
+       "brightness": 60.8,
+       "sharpness": 172,
+       "uciqe": 0.305
+      }
+     },
+     {
+      "id": "dehaze",
+      "name": "Dehazing",
+      "file": "images/dataset-2-UTDAC2020/005725/1-dehaze.jpg",
+      "metrics": {
+       "colorCast": 45.2,
+       "contrast": 12.0,
+       "localContrast": 4.48,
+       "brightness": 48.1,
+       "sharpness": 283,
+       "uciqe": 0.365
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-2-UTDAC2020/005725/2-color.jpg",
+      "metrics": {
+       "colorCast": 1.8,
+       "contrast": 10.2,
+       "localContrast": 4.05,
+       "brightness": 41.7,
+       "sharpness": 256,
+       "uciqe": 0.23
+      }
+     },
+     {
+      "id": "denoise",
+      "name": "Denoising",
+      "file": "images/dataset-2-UTDAC2020/005725/3-denoise.jpg",
+      "metrics": {
+       "colorCast": 1.8,
+       "contrast": 10.1,
+       "localContrast": 3.94,
+       "brightness": 41.7,
+       "sharpness": 184,
+       "uciqe": 0.228
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-2-UTDAC2020/005725/4-clahe.jpg",
+      "metrics": {
+       "colorCast": 1.8,
+       "contrast": 15.0,
+       "localContrast": 8.24,
+       "brightness": 46.1,
+       "sharpness": 911,
+       "uciqe": 0.287
+      }
+     }
+    ]
+   },
+   {
+    "id": "006378",
+    "width": 3840,
+    "height": 2160,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-2-UTDAC2020/006378/0-original.jpg",
+      "metrics": {
+       "colorCast": 59.6,
+       "contrast": 16.0,
+       "localContrast": 3.35,
+       "brightness": 56.3,
+       "sharpness": 64,
+       "uciqe": 0.434
+      }
+     },
+     {
+      "id": "dehaze",
+      "name": "Dehazing",
+      "file": "images/dataset-2-UTDAC2020/006378/1-dehaze.jpg",
+      "metrics": {
+       "colorCast": 56.5,
+       "contrast": 18.4,
+       "localContrast": 4.01,
+       "brightness": 46.3,
+       "sharpness": 83,
+       "uciqe": 0.501
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-2-UTDAC2020/006378/2-color.jpg",
+      "metrics": {
+       "colorCast": 1.2,
+       "contrast": 14.0,
+       "localContrast": 3.25,
+       "brightness": 38.0,
+       "sharpness": 84,
+       "uciqe": 0.256
+      }
+     },
+     {
+      "id": "denoise",
+      "name": "Denoising",
+      "file": "images/dataset-2-UTDAC2020/006378/3-denoise.jpg",
+      "metrics": {
+       "colorCast": 1.2,
+       "contrast": 13.9,
+       "localContrast": 3.17,
+       "brightness": 38.0,
+       "sharpness": 54,
+       "uciqe": 0.255
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-2-UTDAC2020/006378/4-clahe.jpg",
+      "metrics": {
+       "colorCast": 1.2,
+       "contrast": 15.9,
+       "localContrast": 6.45,
+       "brightness": 44.1,
+       "sharpness": 291,
+       "uciqe": 0.274
+      }
+     }
+    ]
+   },
+   {
+    "id": "006467",
+    "width": 3840,
+    "height": 2160,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-2-UTDAC2020/006467/0-original.jpg",
+      "metrics": {
+       "colorCast": 53.3,
+       "contrast": 8.0,
+       "localContrast": 3.19,
+       "brightness": 57.6,
+       "sharpness": 90,
+       "uciqe": 0.31
+      }
+     },
+     {
+      "id": "dehaze",
+      "name": "Dehazing",
+      "file": "images/dataset-2-UTDAC2020/006467/1-dehaze.jpg",
+      "metrics": {
+       "colorCast": 46.9,
+       "contrast": 14.5,
+       "localContrast": 6.01,
+       "brightness": 50.4,
+       "sharpness": 312,
+       "uciqe": 0.418
+      }
+     },
+     {
+      "id": "color",
+      "name": "Color Correction",
+      "file": "images/dataset-2-UTDAC2020/006467/2-color.jpg",
+      "metrics": {
+       "colorCast": 0.5,
+       "contrast": 12.1,
+       "localContrast": 5.22,
+       "brightness": 43.9,
+       "sharpness": 295,
+       "uciqe": 0.225
+      }
+     },
+     {
+      "id": "denoise",
+      "name": "Denoising",
+      "file": "images/dataset-2-UTDAC2020/006467/3-denoise.jpg",
+      "metrics": {
+       "colorCast": 0.5,
+       "contrast": 12.1,
+       "localContrast": 5.08,
+       "brightness": 43.9,
+       "sharpness": 212,
+       "uciqe": 0.224
+      }
+     },
+     {
+      "id": "clahe",
+      "name": "CLAHE",
+      "file": "images/dataset-2-UTDAC2020/006467/4-clahe.jpg",
+      "metrics": {
+       "colorCast": 0.5,
+       "contrast": 17.8,
+       "localContrast": 10.35,
+       "brightness": 47.6,
+       "sharpness": 791,
+       "uciqe": 0.278
+      }
+     }
+    ]
+   }
+  ],
+  "averages": [
+   {
+    "name": "Original",
+    "colorCast": 58.46,
+    "contrast": 9.39,
+    "localContrast": 2.829,
+    "brightness": 60.36,
+    "sharpness": 70.5,
+    "uciqe": 0.334
+   },
+   {
+    "name": "Dehazing",
+    "colorCast": 55.1,
+    "contrast": 13.2,
+    "localContrast": 4.286,
+    "brightness": 52.66,
+    "sharpness": 151.4,
+    "uciqe": 0.399
+   },
+   {
+    "name": "Color Correction",
+    "colorCast": 0.78,
+    "contrast": 10.95,
+    "localContrast": 3.774,
+    "brightness": 45.67,
+    "sharpness": 146.3,
+    "uciqe": 0.212
+   },
+   {
+    "name": "Denoising",
+    "colorCast": 0.78,
+    "contrast": 10.9,
+    "localContrast": 3.66,
+    "brightness": 45.66,
+    "sharpness": 101.6,
+    "uciqe": 0.211
+   },
+   {
+    "name": "CLAHE",
+    "colorCast": 0.77,
+    "contrast": 15.1,
+    "localContrast": 7.798,
+    "brightness": 49.1,
+    "sharpness": 446.0,
+    "uciqe": 0.253
+   }
+  ]
+ },
+ "dataset-3-RUOD": {
+  "images": [
+   {
+    "id": "003979",
+    "width": 960,
+    "height": 640,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-3-RUOD/003979/0-original.jpg",
+      "metrics": {
+       "colorCast": 63.6,
+       "contrast": 19.8,
+       "localContrast": 5.42,
+       "brightness": 40.4,
+       "sharpness": 236,
+       "uciqe": 0.546
+      }
+     },
+     {
+      "id": "color",
+      "name": "Gentle Color Correction",
+      "file": "images/dataset-3-RUOD/003979/1-color.jpg",
+      "metrics": {
+       "colorCast": 22.9,
+       "contrast": 20.1,
+       "localContrast": 5.8,
+       "brightness": 50.2,
+       "sharpness": 317,
+       "uciqe": 0.434
+      }
+     },
+     {
+      "id": "fusion",
+      "name": "Image Fusion (Gamma + CLAHE)",
+      "file": "images/dataset-3-RUOD/003979/2-fusion.jpg",
+      "metrics": {
+       "colorCast": 22.5,
+       "contrast": 19.7,
+       "localContrast": 7.51,
+       "brightness": 52.0,
+       "sharpness": 754,
+       "uciqe": 0.425
+      }
+     }
+    ]
+   },
+   {
+    "id": "005367",
+    "width": 1000,
+    "height": 700,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-3-RUOD/005367/0-original.jpg",
+      "metrics": {
+       "colorCast": 6.0,
+       "contrast": 24.6,
+       "localContrast": 8.62,
+       "brightness": 36.1,
+       "sharpness": 1892,
+       "uciqe": 0.408
+      }
+     },
+     {
+      "id": "color",
+      "name": "Gentle Color Correction",
+      "file": "images/dataset-3-RUOD/005367/1-color.jpg",
+      "metrics": {
+       "colorCast": 1.2,
+       "contrast": 24.2,
+       "localContrast": 8.54,
+       "brightness": 35.5,
+       "sharpness": 1879,
+       "uciqe": 0.405
+      }
+     },
+     {
+      "id": "fusion",
+      "name": "Image Fusion (Gamma + CLAHE)",
+      "file": "images/dataset-3-RUOD/005367/2-fusion.jpg",
+      "metrics": {
+       "colorCast": 1.8,
+       "contrast": 23.7,
+       "localContrast": 10.76,
+       "brightness": 45.1,
+       "sharpness": 3355,
+       "uciqe": 0.385
+      }
+     }
+    ]
+   },
+   {
+    "id": "006547",
+    "width": 1000,
+    "height": 663,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-3-RUOD/006547/0-original.jpg",
+      "metrics": {
+       "colorCast": 12.9,
+       "contrast": 17.6,
+       "localContrast": 7.39,
+       "brightness": 26.4,
+       "sharpness": 1985,
+       "uciqe": 0.435
+      }
+     },
+     {
+      "id": "color",
+      "name": "Gentle Color Correction",
+      "file": "images/dataset-3-RUOD/006547/1-color.jpg",
+      "metrics": {
+       "colorCast": 5.8,
+       "contrast": 18.3,
+       "localContrast": 7.66,
+       "brightness": 27.6,
+       "sharpness": 2149,
+       "uciqe": 0.42
+      }
+     },
+     {
+      "id": "fusion",
+      "name": "Image Fusion (Gamma + CLAHE)",
+      "file": "images/dataset-3-RUOD/006547/2-fusion.jpg",
+      "metrics": {
+       "colorCast": 6.3,
+       "contrast": 18.8,
+       "localContrast": 9.58,
+       "brightness": 40.8,
+       "sharpness": 4127,
+       "uciqe": 0.383
+      }
+     }
+    ]
+   },
+   {
+    "id": "007458",
+    "width": 1917,
+    "height": 1054,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-3-RUOD/007458/0-original.jpg",
+      "metrics": {
+       "colorCast": 18.0,
+       "contrast": 20.3,
+       "localContrast": 9.09,
+       "brightness": 51.3,
+       "sharpness": 1183,
+       "uciqe": 0.432
+      }
+     },
+     {
+      "id": "color",
+      "name": "Gentle Color Correction",
+      "file": "images/dataset-3-RUOD/007458/1-color.jpg",
+      "metrics": {
+       "colorCast": 7.5,
+       "contrast": 19.5,
+       "localContrast": 8.82,
+       "brightness": 50.5,
+       "sharpness": 1241,
+       "uciqe": 0.394
+      }
+     },
+     {
+      "id": "fusion",
+      "name": "Image Fusion (Gamma + CLAHE)",
+      "file": "images/dataset-3-RUOD/007458/2-fusion.jpg",
+      "metrics": {
+       "colorCast": 7.3,
+       "contrast": 20.4,
+       "localContrast": 11.08,
+       "brightness": 51.3,
+       "sharpness": 2446,
+       "uciqe": 0.397
+      }
+     }
+    ]
+   },
+   {
+    "id": "007621",
+    "width": 2560,
+    "height": 1440,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-3-RUOD/007621/0-original.jpg",
+      "metrics": {
+       "colorCast": 29.1,
+       "contrast": 20.7,
+       "localContrast": 5.36,
+       "brightness": 54.4,
+       "sharpness": 290,
+       "uciqe": 0.404
+      }
+     },
+     {
+      "id": "color",
+      "name": "Gentle Color Correction",
+      "file": "images/dataset-3-RUOD/007621/1-color.jpg",
+      "metrics": {
+       "colorCast": 15.5,
+       "contrast": 19.3,
+       "localContrast": 5.11,
+       "brightness": 50.5,
+       "sharpness": 318,
+       "uciqe": 0.351
+      }
+     },
+     {
+      "id": "fusion",
+      "name": "Image Fusion (Gamma + CLAHE)",
+      "file": "images/dataset-3-RUOD/007621/2-fusion.jpg",
+      "metrics": {
+       "colorCast": 15.6,
+       "contrast": 18.7,
+       "localContrast": 7.34,
+       "brightness": 52.8,
+       "sharpness": 875,
+       "uciqe": 0.344
+      }
+     }
+    ]
+   },
+   {
+    "id": "009608",
+    "width": 969,
+    "height": 753,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-3-RUOD/009608/0-original.jpg",
+      "metrics": {
+       "colorCast": 27.5,
+       "contrast": 19.6,
+       "localContrast": 11.01,
+       "brightness": 54.3,
+       "sharpness": 1077,
+       "uciqe": 0.383
+      }
+     },
+     {
+      "id": "color",
+      "name": "Gentle Color Correction",
+      "file": "images/dataset-3-RUOD/009608/1-color.jpg",
+      "metrics": {
+       "colorCast": 13.3,
+       "contrast": 19.2,
+       "localContrast": 10.76,
+       "brightness": 54.1,
+       "sharpness": 1185,
+       "uciqe": 0.333
+      }
+     },
+     {
+      "id": "fusion",
+      "name": "Image Fusion (Gamma + CLAHE)",
+      "file": "images/dataset-3-RUOD/009608/2-fusion.jpg",
+      "metrics": {
+       "colorCast": 13.2,
+       "contrast": 21.6,
+       "localContrast": 13.98,
+       "brightness": 53.0,
+       "sharpness": 2689,
+       "uciqe": 0.35
+      }
+     }
+    ]
+   },
+   {
+    "id": "011272",
+    "width": 959,
+    "height": 704,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-3-RUOD/011272/0-original.jpg",
+      "metrics": {
+       "colorCast": 24.8,
+       "contrast": 15.0,
+       "localContrast": 8.86,
+       "brightness": 55.9,
+       "sharpness": 880,
+       "uciqe": 0.34
+      }
+     },
+     {
+      "id": "color",
+      "name": "Gentle Color Correction",
+      "file": "images/dataset-3-RUOD/011272/1-color.jpg",
+      "metrics": {
+       "colorCast": 10.6,
+       "contrast": 15.2,
+       "localContrast": 8.89,
+       "brightness": 57.3,
+       "sharpness": 896,
+       "uciqe": 0.293
+      }
+     },
+     {
+      "id": "fusion",
+      "name": "Image Fusion (Gamma + CLAHE)",
+      "file": "images/dataset-3-RUOD/011272/2-fusion.jpg",
+      "metrics": {
+       "colorCast": 10.7,
+       "contrast": 18.4,
+       "localContrast": 12.11,
+       "brightness": 53.0,
+       "sharpness": 2013,
+       "uciqe": 0.33
+      }
+     }
+    ]
+   },
+   {
+    "id": "013070",
+    "width": 888,
+    "height": 843,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-3-RUOD/013070/0-original.jpg",
+      "metrics": {
+       "colorCast": 20.9,
+       "contrast": 10.6,
+       "localContrast": 3.43,
+       "brightness": 50.7,
+       "sharpness": 616,
+       "uciqe": 0.35
+      }
+     },
+     {
+      "id": "color",
+      "name": "Gentle Color Correction",
+      "file": "images/dataset-3-RUOD/013070/1-color.jpg",
+      "metrics": {
+       "colorCast": 8.6,
+       "contrast": 10.7,
+       "localContrast": 3.44,
+       "brightness": 53.1,
+       "sharpness": 631,
+       "uciqe": 0.304
+      }
+     },
+     {
+      "id": "fusion",
+      "name": "Image Fusion (Gamma + CLAHE)",
+      "file": "images/dataset-3-RUOD/013070/2-fusion.jpg",
+      "metrics": {
+       "colorCast": 8.5,
+       "contrast": 12.1,
+       "localContrast": 4.98,
+       "brightness": 53.3,
+       "sharpness": 1390,
+       "uciqe": 0.324
+      }
+     }
+    ]
+   },
+   {
+    "id": "013866",
+    "width": 1280,
+    "height": 720,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-3-RUOD/013866/0-original.jpg",
+      "metrics": {
+       "colorCast": 20.3,
+       "contrast": 14.1,
+       "localContrast": 5.37,
+       "brightness": 47.2,
+       "sharpness": 858,
+       "uciqe": 0.398
+      }
+     },
+     {
+      "id": "color",
+      "name": "Gentle Color Correction",
+      "file": "images/dataset-3-RUOD/013866/1-color.jpg",
+      "metrics": {
+       "colorCast": 9.9,
+       "contrast": 14.1,
+       "localContrast": 5.23,
+       "brightness": 45.1,
+       "sharpness": 822,
+       "uciqe": 0.354
+      }
+     },
+     {
+      "id": "fusion",
+      "name": "Image Fusion (Gamma + CLAHE)",
+      "file": "images/dataset-3-RUOD/013866/2-fusion.jpg",
+      "metrics": {
+       "colorCast": 10.0,
+       "contrast": 13.9,
+       "localContrast": 6.22,
+       "brightness": 48.2,
+       "sharpness": 1535,
+       "uciqe": 0.35
+      }
+     }
+    ]
+   },
+   {
+    "id": "013993",
+    "width": 1280,
+    "height": 720,
+    "stages": [
+     {
+      "id": "original",
+      "name": "Original",
+      "file": "images/dataset-3-RUOD/013993/0-original.jpg",
+      "metrics": {
+       "colorCast": 14.7,
+       "contrast": 22.2,
+       "localContrast": 4.77,
+       "brightness": 42.0,
+       "sharpness": 529,
+       "uciqe": 0.352
+      }
+     },
+     {
+      "id": "color",
+      "name": "Gentle Color Correction",
+      "file": "images/dataset-3-RUOD/013993/1-color.jpg",
+      "metrics": {
+       "colorCast": 7.1,
+       "contrast": 21.9,
+       "localContrast": 4.71,
+       "brightness": 41.0,
+       "sharpness": 544,
+       "uciqe": 0.311
+      }
+     },
+     {
+      "id": "fusion",
+      "name": "Image Fusion (Gamma + CLAHE)",
+      "file": "images/dataset-3-RUOD/013993/2-fusion.jpg",
+      "metrics": {
+       "colorCast": 7.3,
+       "contrast": 20.0,
+       "localContrast": 5.32,
+       "brightness": 46.8,
+       "sharpness": 728,
+       "uciqe": 0.299
+      }
+     }
+    ]
+   }
+  ],
+  "averages": [
+   {
+    "name": "Original",
+    "colorCast": 23.78,
+    "contrast": 18.45,
+    "localContrast": 6.932,
+    "brightness": 45.87,
+    "sharpness": 954.6,
+    "uciqe": 0.405
+   },
+   {
+    "name": "Gentle Color Correction",
+    "colorCast": 10.24,
+    "contrast": 18.25,
+    "localContrast": 6.896,
+    "brightness": 46.49,
+    "sharpness": 998.2,
+    "uciqe": 0.36
+   },
+   {
+    "name": "Image Fusion (Gamma + CLAHE)",
+    "colorCast": 10.32,
+    "contrast": 18.73,
+    "localContrast": 8.888,
+    "brightness": 49.63,
+    "sharpness": 1991.2,
+    "uciqe": 0.359
+   }
+  ]
+ }
+}
